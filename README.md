@@ -25,7 +25,7 @@
 
 **使用経験のある技術**
 
-`Supabase` `Python` `FastAPI` `TextAlive App API` `Git / GitHub`
+`Supabase` `Python` `FastAPI` `TextAlive App API` `Zustand` `Konva` `Ollama` `Playwright` `HTML / CSS` `jQuery` `Java` `Git / GitHub`
 
 ---
 
@@ -51,13 +51,23 @@
 
 ---
 
-### 制作中の作品
+### 個人開発
 
-| 作品 | 概要 | 使用技術 |
-| --- | --- | --- |
-| **NextScope** | Next.js の動きを実際に確認しながら学べる Web 教材。Server Components や Server Actions の処理フローを可視化する | Next.js / TypeScript / shadcn/ui / Shiki |
-| **ai-food-manage** | 食材の管理を AI で支援する Web アプリ。フロントからバックエンド、AI 機能までを一通り自分で組み立てる | Next.js / Supabase / FastAPI / Python |
-| **BotなしAI会議改善アプリ** | Bot を会議に参加させず、録音や音声ファイルから AI が議事録を生成し会議の無駄を分析する | Next.js / TypeScript / shadcn/ui |
+| 作品 | 状態 | 概要 | 使用技術 |
+| --- | --- | --- | --- |
+| **[NextScope](https://nextscope.vercel.app)** | 公開中 | Next.js の動きを実際に確認しながら学べる Web 教材。Server Components や Server Actions の処理フローを可視化する。教材ページ自体が解説している技術で動き、21本の教材を公開中 ・ [リポジトリ](https://github.com/haru-yoshi-5/Next.js) | Next.js 16 / React 19 / TypeScript / shadcn/ui / Shiki |
+| **[KOEBIT](https://github.com/haru-yoshi-5/OpenUTAU)** | 開発中 | 歌声合成ソフト OpenUtau の調声作業を支援する Web アプリ。USTX をブラウザで読み込み、ピッチ編集や調声プリセットを試して書き戻せる。ローカル AI（Ollama）による調声提案にも対応 | React 19 / TypeScript / Konva / Zustand / Ollama / Vite+ |
+| **ai-food-manage** | 制作中 | 食材の管理を AI で支援する Web アプリ。フロントからバックエンド、AI 機能までを一通り自分で組み立てる | Next.js / Supabase / FastAPI / Python |
+| **BotなしAI会議改善アプリ** | 制作中 | Bot を会議に参加させず、録音や音声ファイルから AI が議事録を生成し会議の無駄を分析する | Next.js / TypeScript / shadcn/ui |
+
+### 学内コンテスト作品
+
+HAL3校合同学内コンテストに応募した、個人制作の静的 Web サイトです。
+
+| 作品 | 時期 | 概要 | 使用技術 |
+| --- | --- | --- | --- |
+| **[アーティストサイト](https://github.com/haru-yoshi-5/HAL-WF11-ArtistSite)** | 1年前期 | 「25時、ナイトコードで。」を題材にした、アーティスト公式サイト風の5ページ構成のサイト | HTML / CSS |
+| **[スポーツ系サイト](https://github.com/haru-yoshi-5/HAL-WF12-SportsSite)** | 1年後期 | フィットネスジムを題材にした1ページ完結のサービスサイト。スライダーやスクロール演出を実装 | HTML / CSS / JavaScript / jQuery |
 
 ---
 
