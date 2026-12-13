@@ -67,8 +67,8 @@
 | 作品 | 時期・結果 | 概要 | 使用技術 |
 | --- | --- | --- | --- |
 | **[まなびのわ](https://github.com/user-fm/manabinowa)** | 🏆 HAL名古屋 学内3校合同コンテスト 技術力賞 | U-22プログラミング・コンテスト応募作品。全国のボランティアや地域住民の力を借りて、公立小中学校の教員の校務負担を減らす Web サービス。4人のチームで開発し、ボランティアのマッチング・オンライン指導のセッションルーム・AI によるチャット監視の実装を担当 | Next.js 16 / React 19 / TypeScript / Supabase / Drizzle ORM / Zod |
-| **[アーティストサイト](https://github.com/haru-yoshi-5/HAL-WF11-ArtistSite)** | 1年前期 | 「25時、ナイトコードで。」を題材にした、アーティスト公式サイト風の5ページ構成のサイト | HTML / CSS |
-| **[スポーツ系サイト](https://github.com/haru-yoshi-5/HAL-WF12-SportsSite)** | 1年後期 | フィットネスジムを題材にした1ページ完結のサービスサイト。スライダーやスクロール演出を実装 | HTML / CSS / JavaScript / jQuery |
+| **[アーティストサイト](https://github.com/haru-yoshi-5/HAL-WF11-ArtistSite)** | 🏆 1年前期 構成力賞 | 「25時、ナイトコードで。」を題材にした、アーティスト公式サイト風の5ページ構成のサイト | HTML / CSS |
+| **[スポーツ系サイト](https://github.com/haru-yoshi-5/HAL-WF12-SportsSite)** | 🏆 1年後期 銀賞 | フィットネスジムを題材にした1ページ完結のサービスサイト。スライダーやスクロール演出を実装 | HTML / CSS / JavaScript / jQuery |
 
 ---
 
